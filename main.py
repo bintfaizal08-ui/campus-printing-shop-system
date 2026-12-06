@@ -100,6 +100,7 @@ class PrintingShop:
         self.orders.append(order)  # The Library-like manager stores an object.
         self.save_orders()
         print(f"Added {new_id}; total = {order.calculate_total()} THB (Pending).")
+        print(f"Order {new_id} has been successfully saved.")
 
     def view_orders(self):
         if not self.orders:
