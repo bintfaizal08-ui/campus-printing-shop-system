@@ -106,6 +106,7 @@ class PrintingShop:
             print("No orders found.")
         for order in self.orders:
             order.display()
+        print(f"Total orders: {len(self.orders)}")
 
     def search_order(self):
         order = self.find_order(input("Order ID: ").strip())
