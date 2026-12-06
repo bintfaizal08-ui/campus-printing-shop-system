@@ -12,3 +12,14 @@ The program uses two classes. `PrintOrder` represents a single printing job, whi
 1. Keep `main.py` and `orders.txt` in the same folder.
 2. Open a terminal in that folder.
 3. Type `python main.py`
+
+## Student A: Khadeejah
+
+**Change:** Added a total order count to `view_orders()` in `main.py`.
+
+**Line added:**
+`print(f"Total orders: {len(self.orders)}")`
+
+**What it does:** After all orders are displayed, it prints how many orders are in the list. `len(self.orders)` counts the items in the list. The line sits after the loop so the total prints once, not after every order.
+
+**Tested:** Added a third order, chose option 2, and the program showed `Total orders: 3`.
