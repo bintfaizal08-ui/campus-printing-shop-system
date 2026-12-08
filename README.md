@@ -54,3 +54,34 @@ This improvement informs users that their printing order has been successfully s
 - Output: Order O003 has been successfully saved.
 
 The modification was tested successfully without affecting the original system features.
+
+Student C – Nyan Win Tun
+
+Order Count by Status
+Modification
+
+I modified the view_by_status() method in the PrintingShop class by adding a counter to calculate the number of orders matching the selected status.
+
+Added Code
+
+count = 0
+
+count += 1
+
+print(f"Total {status} orders: {count}")
+
+Purpose
+
+This modification helps users quickly identify the total number of Pending and Completed printing orders.
+
+Testing Results
+
+Initial Pending orders: 1
+
+Initial Completed orders: 1
+
+Pending orders after adding a new order: 2
+
+Explanation
+
+The counter starts at zero and increases by one whenever an order matches the selected status. After checking all orders, the program displays the total number of matching orders.
