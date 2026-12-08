@@ -129,12 +129,15 @@ class PrintingShop:
 
     def view_by_status(self, status):
         found = False
+        count = 0
         for order in self.orders:
             if order.status == status:
                 order.display()
                 found = True
+                count += 1
         if not found:
             print(f"No {status.lower()} orders.")
+        print(f"Total {status} orders: {count}")
 
     def start(self):
         while True:
